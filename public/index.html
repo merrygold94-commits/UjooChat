@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no, interactive-widget=resizes-content">
+<title>우주챗 · AI Roleplay</title>
+<link rel="stylesheet" href="/styles.css?v=202612242">
+  <link rel="manifest" href="/manifest.json?v=202612232">
+  <link rel="icon" type="image/png" href="/logo.png">
+  <link rel="apple-touch-icon" href="/logo.png">
+  <meta name="theme-color" content="#12121a">
+</head>
+<body><div class="app">
+<header class="top"><div class="brand"><div class="logo" role="button" tabindex="0" onclick="goHome()"><span class="brand-space">우주</span><span class="brand-chat">챗</span></div><div class="top-actions"><button class="iconbtn chat-return-arrow" id="chatReturnArrow" aria-label="채팅으로 돌아가기" onclick="returnToChat()" style="display:none">←</button><button class="iconbtn" aria-label="설정" onclick="openAppSettings()">⚙</button></div></div>
+<nav class="nav" id="nav">
+<button class="active" data-page="characters">캐릭터</button><button data-page="presets">프리셋</button><button data-page="connections">연결</button><button data-page="lorebooks">로어북</button><button data-page="personas">페르소나</button><button data-page="regex">정규식</button><button data-page="extensions">확장</button>
+</nav></header>
+<main class="main" id="main"></main></div>
+<div class="modalbg" id="modalbg" onclick="if(event.target===this)closeModal()"><div class="modal" id="modal"></div></div><div class="toast" id="toast"></div>
+<script src="/app.js?v=202612243"></script>
+<script src="/js/settings.js?v=202612242"></script>
+<script src="/js/collections.js?v=202612233"></script>
+<script src="/js/ooc-receipt.js?v=202612221"></script>
+<script src="/js/chat-scroll.js?v=202612241"></script>
+<!-- [backup preserved] <script src="/quote-card.js?v=202612221"></script> -->
+<script src="/js/feat-quote-card-v2.js?v=202612243"></script>
+<script src="/regex-engine.js?v=202612241"></script>
+<script src="/prompt.js?v=202612233"></script>
+<script src="/summary.js?v=202612220"></script>
+<script src="/chat-extra.js?v=202612232"></script>
+<script src="/ext-loader.js"></script>
+<script src="msg-search.js?v=202612221"></script>
+<script src="ghost-mode.js?v=202612241"></script>
+<script src="/js/feat-quick-commands.js?v=202612241"></script>
+<script src="/js/feat-turn-capture.js?v=202612243"></script>
+<script src="/js/feat-chat-model-lock.js?v=202612232"></script>
+<script src="/js/feat-chat-export.js?v=202612242"></script>
+<script src="/js/feat-choice-mode.js?v=202612245"></script>
+</body>
+</html>
